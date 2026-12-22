@@ -29,5 +29,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://tech.davirian.live/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://tech.davirian.live/",
+      "permanent": false
+    }
   ]
 }
